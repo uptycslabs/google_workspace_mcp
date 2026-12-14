@@ -1,34 +1,44 @@
+<!-- mcp-name: io.github.taylorwilsdon/workspace-mcp -->
+
 <div align="center">
 
 # <span style="color:#cad8d9">Google Workspace MCP Server</span> <img src="https://github.com/user-attachments/assets/b89524e4-6e6e-49e6-ba77-00d6df0c6e5c" width="80" align="right" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![PyPI](https://img.shields.io/pypi/v/workspace-mcp.svg)](https://pypi.org/project/workspace-mcp/)
-[![PyPI Downloads](https://static.pepy.tech/personalized-badge/workspace-mcp?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=BLUE&left_text=pip%20downloads)](https://pepy.tech/projects/workspace-mcp)
-[![Website](https://img.shields.io/badge/Website-workspacemcp.com-green.svg)](https://workspacemcp.com)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/workspace-mcp?period=total&units=NONE&left_color=GREY&right_color=BLUE&left_text=pypi+downloads)](https://pepy.tech/projects/workspace-mcp)
+[![MCP Toplist](https://img.shields.io/badge/MCP%20Toplist-Top%200.01%25-059669?labelColor=27272a)](https://mcptoplist.com/server/glama%2Ftaylorwilsdon%2Fgoogle_workspace_mcp)
+[![Website](https://img.shields.io/badge/Website-workspacemcp.com-green.svg)](https://workspacemcp.com/?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=badge-website)
 
-*Full natural language control over Google Calendar, Drive, Gmail, Docs, Sheets, Slides, Forms, Tasks, and Chat through all MCP clients, AI assistants and developer tools.*
+*Full natural language control over Google Calendar, Drive, Gmail, Docs, Sheets, Slides, Forms, Tasks, Contacts, and Chat through all MCP clients, AI assistants and developer tools.*
+*Includes a full featured CLI & Code Mode for use with tools like Claude Code and Codex!*
 
-**The most feature-complete Google Workspace MCP server**, now with Remote OAuth2.1 multi-user support and 1-click Claude installation.
+**The fastest, most feature-complete Google Workspace MCP server** is in a class of it's own, and can do things that Google's own tooling and the built-in integrations in Claude and ChatGPT can't come close to with multi-user support, rich fine-grained editing tools and the most extensive coverage of any Workspace AI integration in existence.
 
-
-###### Support for all free Google accounts (Gmail, Docs, Drive etc) & Google Workspace plans (Starter, Standard, Plus, Enterprise, Non Profit) with expanded app options like Chat & Spaces. <br/> Interested in a private cloud instance? [That can be arranged.](https://workspacemcp.com/workspace-mcp-cloud)
-
+By leveraging native OAuth 2.1, stateless deployment capability and external auth server & gateway passthrough auth support, it's also the only way to self-host secure, telemetry-free Workspace access for yourself or your whole company, for use with any AI client or tool! Supports all free Google accounts & Google Workspace plans with expanded app options like Chat & Spaces.
 
 </div>
 
+<p align="center">
+  <a href="https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=hero-docs">
+    <img src="https://img.shields.io/badge/Read%20the%20Docs-0969DA?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read the Docs">
+  </a><a href="https://workspacemcp.com/quick-start?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=hero-quickstart">
+    <img src="https://img.shields.io/badge/Quick%20Start-2EA44F?style=for-the-badge" alt="Quick Start Guide">
+  </a>
+</p>
+
 <div align="center">
-<a href="https://glama.ai/mcp/servers/@taylorwilsdon/google_workspace_mcp">
-  <img width="195" src="https://glama.ai/mcp/servers/@taylorwilsdon/google_workspace_mcp/badge" alt="Google Workspace Server MCP server" align="center"/>
-</a>
 <a href="https://www.pulsemcp.com/servers/taylorwilsdon-google-workspace">
-<img width="456" src="https://github.com/user-attachments/assets/0794ef1a-dc1c-447d-9661-9c704d7acc9d" align="center"/>
+<img width="375" src="https://github.com/user-attachments/assets/0794ef1a-dc1c-447d-9661-9c704d7acc9d" align="center"/>
 </a>
+</div>
+<br />
+<div align="center">
+<a href="https://workspacemcp.com/workspace-mcp-cloud?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=hero-cloud"><img width="400" height="53" alt="workspace-cloud" src="https://github.com/user-attachments/assets/349a6bab-c83a-4254-be2e-4ac6a9e8b3e5" /></a>
 </div>
 
 ---
-
 
 **See it in action:**
 <div align="center">
@@ -37,1331 +47,314 @@
 
 ---
 
-### A quick plug for AI-Enhanced Docs
-<details>
-<summary>◆ <b>But why?</b></summary>
+## What It Does
 
-**This README was written with AI assistance, and here's why that matters**
->
-> As a solo dev building open source tools, comprehensive documentation often wouldn't happen without AI help. Using agentic dev tools like **Roo** & **Claude Code** that understand the entire codebase, AI doesn't just regurgitate generic content - it extracts real implementation details and creates accurate, specific documentation.
->
-> In this case, Sonnet 4 took a pass & a human (me) verified them 8/16/25.
-</details>
+Workspace MCP connects AI assistants to all twelve major Google Workspace services - 120+ tools behind a single MCP server, with OAuth 2.1 multi-user auth, three progressive tool tiers, read-only mode, a full CLI, and stateless container deployment. It runs locally over stdio for legacy clients and remotely over streamable HTTP with full implementation of the latest MCP spec.
 
-## <span style="color:#adbcbc">Overview</span>
+The README covers just enough to get you running, with extensive documentation on the website:
 
-A production-ready MCP server that integrates all major Google Workspace services with AI assistants. It supports both single-user operation and multi-user authentication via OAuth 2.1, making it a powerful backend for custom applications. Built with FastMCP for optimal performance, featuring advanced authentication handling, service caching, and streamlined development patterns.
+| Where to go | What you'll find |
+|:---|:---|
+| **[Quick&nbsp;Start](https://workspacemcp.com/quick-start?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-quickstart)** | Google Cloud setup, credentials, and client connection with screenshots |
+| **[Full&nbsp;Documentation](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-docs)** | Every tool, parameter, and auth mode |
+| **[Advanced&nbsp;Deployment](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-deployment)** | Reverse proxy & nginx config, origin validation, credential store backends (GCS/CMEK), [trusted-gateway identity](https://workspacemcp.com/docs/deployment/gateway-identity?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-gateway-identity), and the complete environment variable reference |
+| **[Client&nbsp;Setup&nbsp;Guides](https://workspacemcp.com/guides?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-guides)** | Claude Desktop/web Connectors, ChatGPT Developer Mode, and more |
+| **[FAQ&nbsp;&&nbsp;Troubleshooting](https://workspacemcp.com/welcome/faq?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=nav-faq)** | Enabling Google APIs, OAuth errors, redirect URIs, Google Chat setup, client quirks |
 
-**Simplified Setup**: Now uses Google Desktop OAuth clients - no redirect URIs or port configuration needed!
+## <span style="color:#adbcbc">Security & Compliance</span>
 
-## <span style="color:#adbcbc">Features</span>
-
-<table align="center" style="width: 100%; max-width: 100%;">
+<table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top" width="50%">
 
-**<span style="color:#72898f">@</span> Gmail** • **<span style="color:#72898f">≡</span> Drive** • **<span style="color:#72898f">⧖</span> Calendar** **<span style="color:#72898f">≡</span> Docs**
-- Complete Gmail management, end to end coverage
-- Full calendar management with advanced features
-- File operations with Office format support
-- Document creation, editing & comments
-- Deep, exhaustive support for fine grained editing
+**For Security Teams**
 
----
+By default, this server sends no data anywhere except Google's APIs, on behalf of the authenticated user, using your own OAuth client credentials. There is no usage reporting, analytics, license server, or SaaS dependency outside optional OTel support for your own usage.
 
-**<span style="color:#72898f">≡</span> Forms** • **<span style="color:#72898f">@</span> Chat** • **<span style="color:#72898f">≡</span> Sheets** • **<span style="color:#72898f">≡</span> Slides**
-- Form creation, publish settings & response management
-- Space management & messaging capabilities
-- Spreadsheet operations with flexible cell management
-- Presentation creation, updates & content manipulation
+- **Fully open source** — every line is auditable in this repo
+- **Your OAuth client, your GCP project** — credentials never leave your environment & you control scopes
+- **You control the network** — deploy behind your reverse proxy, in your VPC, on your own terms
+- **Stateless mode** — zero disk writes for locked-down container environments
+- **Sensitive path blocking** — local file reads default to the managed attachment directory, and `validate_file_path()` also blocks `.env` and `.env.*` files, the server's own credentials directory, and common credential stores such as `~/.ssh/` and `~/.aws/` as a best-effort backstop if `ALLOWED_FILE_DIRS` is broadened
+
+Full dependency tree in `pyproject.toml`, pinned in `uv.lock`.
 
 </td>
-<td width="50%" valign="top">
+<td valign="top" width="50%">
 
-**<span style="color:#72898f">⊠</span> Authentication & Security**
-- Advanced OAuth 2.0 & OAuth 2.1 support
-- Automatic token refresh & session management
-- Transport-aware callback handling
-- Multi-user bearer token authentication
-- Innovative CORS proxy architecture
+**For Legal & Procurement**
 
----
+This project is [MIT licensed](LICENSE) — 
 
-**<span style="color:#72898f">✓</span> Tasks** • **<span style="color:#72898f">◆</span> Custom Search** • **<span style="color:#72898f">↻</span> Transport Support**
-- Full support for all MCP Transports
-- Task & task list management with hierarchy
-- Programmable Search Engine (PSE) integration
-
+- **Use commercially without restriction** — build products, sell services, deploy internally
+- **Fork, embed, redistribute** — MIT requires only attribution
+- **No CLA** — contributions remain under MIT
+- **No built-in telemetry to disclose** — optional tracing is off unless you configure it
+- **No network effects** — the server never contacts any endpoint you didn't configure
+- **Standard dependency licenses** — MIT, Apache 2.0, and BSD throughout the dependency chain; no copyleft, no AGPL
 </td>
 </tr>
 </table>
 
----
+## Services
+
+<table width="100%" align="center">
+<tr>
+<td align="center" width="25%">
+<h3>📧</h3><a href="https://workspacemcp.com/gmail?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-gmail"><b>Gmail</b></a><br>
+<sub>15 tools - search, send, draft,<br>labels, filters, attachments</sub>
+</td>
+<td align="center" width="25%">
+<h3>📁</h3><a href="https://workspacemcp.com/google-drive?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-drive"><b>Drive</b></a><br>
+<sub>16 tools - search, create, share,<br>import Office files</sub>
+</td>
+<td align="center" width="25%">
+<h3>📅</h3><a href="https://workspacemcp.com/google-calendar?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-calendar"><b>Calendar</b></a><br>
+<sub>7 tools - events, sharing, free/busy,<br>Out of Office, Focus Time</sub>
+</td>
+<td align="center" width="25%">
+<h3>📝</h3><a href="https://workspacemcp.com/google-docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-docs"><b>Docs</b></a><br>
+<sub>19 tools - edit, style, tables,<br>tabs, comments, export</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<h3>📊</h3><a href="https://workspacemcp.com/google-sheets?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-sheets"><b>Sheets</b></a><br>
+<sub>14 tools - ranges, tables,<br>formatting, conditional rules</sub>
+</td>
+<td align="center" width="25%">
+<h3>🖼️</h3><a href="https://workspacemcp.com/google-slides?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-slides"><b>Slides</b></a><br>
+<sub>6 tools - create, read, batch update,<br>slide images, comments</sub>
+</td>
+<td align="center" width="25%">
+<h3>📋</h3><a href="https://workspacemcp.com/google-forms?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-forms"><b>Forms</b></a><br>
+<sub>6 tools - build forms, publish,<br>read responses</sub>
+</td>
+<td align="center" width="25%">
+<h3>✅</h3><a href="https://workspacemcp.com/google-tasks?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-tasks"><b>Tasks</b></a><br>
+<sub>6 tools - tasks & lists<br>with hierarchy</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<h3>👤</h3><a href="https://workspacemcp.com/google-contacts?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-contacts"><b>Contacts</b></a><br>
+<sub>8 tools - people, groups,<br>batch operations</sub>
+</td>
+<td align="center" width="25%">
+<h3>💬</h3><a href="https://workspacemcp.com/google-chat?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-chat"><b>Chat</b></a><br>
+<sub>6 tools - spaces, messages,<br>search, reactions</sub>
+</td>
+<td align="center" width="25%">
+<h3>🔍</h3><a href="https://workspacemcp.com/google-search?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-search"><b>Custom Search</b></a><br>
+<sub>2 tools - programmable<br>web search</sub>
+</td>
+<td align="center" width="25%">
+<h3>⚡</h3><a href="https://workspacemcp.com/google-apps-script?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-google-apps-script"><b>Apps Script</b></a><br>
+<sub>15 tools - write, deploy,<br>run & debug scripts</sub>
+</td>
+</tr>
+</table>
+
+Each page lists every tool with its tier, parameters, required scopes, and example prompts. The [complete reference](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-docs-all) covers all twelve in one place.
+
+> 💬 **Google Chat** needs a one-time Chat app configuration and a Workspace account - see the [Chat setup FAQ](https://workspacemcp.com/welcome/faq?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=services-chat-faq).
 
 ## Quick Start
 
+> Set credentials → pick a launch command → connect your client. Full walkthrough with screenshots: **[workspacemcp.com/quick-start](https://workspacemcp.com/quick-start?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=quickstart-hero)**
+
+You'll need an OAuth client from [Google Cloud Console](https://console.cloud.google.com/) in a project with the Google APIs enabled for the services you plan to use. The docs have [one-click enable links for every API](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=quickstart-enable-apis#authentication) plus a single `gcloud services enable` command that covers them all, and the [quick start guide](https://workspacemcp.com/quick-start?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=quickstart-inline) walks through the whole setup in about five minutes.
+
 <details>
-<summary><b>Quick Reference Card</b> - Essential commands & configs at a glance</summary>
+<summary><b>Let your coding agent do the setup</b> - paste this prompt into Claude Code or any agent with shell access</summary>
+
+<br>
+
+The agent runs every `gcloud` step and checks its own work. Google has no CLI or API for the consent screen or a standard OAuth client, so it hands you two short console steps and gives you the exact links. The prompt tells it never to read or repeat your client secret.
+
+```text
+Set up the Google Workspace MCP server (https://github.com/taylorwilsdon/google_workspace_mcp) on this machine. Use the gcloud CLI for everything it supports, check each step, and stop and ask me when something fails or needs a decision.
+
+Ask me first, all at once:
+1. A new Google Cloud project or an existing one (list mine with `gcloud projects list`).
+2. Which services: gmail, drive, calendar, docs, sheets, slides, forms, tasks, contacts, chat, search, appscript (default: gmail drive calendar docs sheets).
+3. Which tool tier (core, extended, complete) and whether to run read-only.
+4. Which MCP client to connect (default: this one).
+
+Safety rules for the whole run:
+- Show me every command that creates or changes something before you run it. Read-only commands are fine.
+- Never print, echo, log or paste the OAuth client secret, and never ask me to paste it into chat. Don't open the client secret file with a file-reading tool; only use the commands below that print the client ID and client type.
+- Change only the project I picked. Don't touch billing, IAM roles, org policies or service accounts, and don't create keys.
+- Don't put credentials in any git repository or in a file another process can read.
+
+Steps:
+1. Check that `gcloud` and `uv` are installed and that `gcloud auth list` shows an active account. If I need to log in, tell me to run `! gcloud auth login` myself, since it opens a browser.
+2. Create the project if I picked a new one (`gcloud projects create <PROJECT_ID>`). Pass `--project <PROJECT_ID>` to every gcloud command from here on instead of running `gcloud config set project`, so my default project stays unchanged.
+3. Enable the APIs for my services in a single `gcloud services enable --project <PROJECT_ID>` call: gmail.googleapis.com, drive.googleapis.com (drive, docs, sheets, slides, appscript), calendar-json.googleapis.com, docs.googleapis.com, sheets.googleapis.com, slides.googleapis.com, forms.googleapis.com, tasks.googleapis.com, people.googleapis.com (contacts, chat), chat.googleapis.com, customsearch.googleapis.com (search), script.googleapis.com (appscript). Confirm with `gcloud services list --enabled --project <PROJECT_ID>`. If I chose appscript, also tell me to open https://script.google.com/home/usersettings and turn on "Google Apps Script API". Warn me first that the switch is per user but applies to every app I authorize, not just this server, and that gcloud can't set it.
+4. Console step: send me to https://console.cloud.google.com/auth/overview?project=<PROJECT_ID> to set up the consent screen. Audience is Internal if my account belongs to a Google Workspace organization, otherwise External, with my email added as a test user under Audience. Tell me that External apps in Testing status get refresh tokens that expire after 7 days. If I chose chat, also point me to the one-time Chat app configuration in https://workspacemcp.com/welcome/faq. Wait until I say it's done.
+5. Console step: send me to https://console.cloud.google.com/auth/clients/create?project=<PROJECT_ID> to create a client with application type "Desktop app", download its JSON, and tell you the downloaded file's path. Wait for the path.
+6. Run `mkdir -p ~/.config/workspace-mcp && chmod 700 ~/.config/workspace-mcp`, move the file to ~/.config/workspace-mcp/client_secret.json (ask me before replacing one that is already there), and `chmod 600` it. Check it without showing the secret: `python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); k=next(iter(d)); print(k, d[k]["client_id"])' ~/.config/workspace-mcp/client_secret.json`. The type should be "installed" and the client ID should end in .apps.googleusercontent.com.
+7. Start the server over streamable HTTP with OAuth 2.1. Check that nothing is listening on port 8000, then give me this command to run in a separate terminal that I leave open: `env -u GOOGLE_OAUTH_CLIENT_ID -u GOOGLE_OAUTH_CLIENT_SECRET PORT=8000 MCP_ENABLE_OAUTH21=true WORKSPACE_MCP_HOST=127.0.0.1 GOOGLE_CLIENT_SECRET_PATH=~/.config/workspace-mcp/client_secret.json uvx workspace-mcp --transport streamable-http --tool-tier <tier> --tools <services>`, plus `--read-only` if I chose it. If I chose search, first tell me that Google has closed the Custom Search JSON API to new customers and discontinues it on January 1, 2027 (https://developers.google.com/custom-search/v1/overview), and ask whether to drop search. If I keep it, tell me to create the API key and Programmable Search Engine myself, run `read -rs GOOGLE_PSE_API_KEY && export GOOGLE_PSE_API_KEY` (fish: `read -gsx GOOGLE_PSE_API_KEY`) in the terminal that will run the server, before the launch command, so the key stays out of shell history, and add `GOOGLE_PSE_ENGINE_ID=<id>` before `uvx`; never ask me for the key. Don't start it as your own background job, since it would stop when this session ends, and don't install a launchd or systemd service unless I ask. When I say it's running, check that `curl -s http://localhost:8000/health` reports "healthy", then register it with my MCP client. For Claude Code: `claude mcp add --scope user --transport http workspace-mcp http://localhost:8000/mcp`. For other clients, follow https://workspacemcp.com/guides.
+8. Verify: have me restart or reconnect the client and sign in with Google in the browser (in Claude Code, run `/mcp` and choose workspace-mcp). Then call one read-only tool, such as listing my calendars or searching my Drive.
+
+Finish with a short report: project ID, APIs enabled, where the credentials file is, the command that starts the server (it must be running whenever I use the tools), the client config you changed, the tool call that proved it works, and anything I still need to do.
+```
+
+</details>
+
+> **Agentic OAuth clients:** this server only calls Google's REST APIs, so your OAuth client does not need Google's "Use this client for an AI-powered agent" setting. If your organization wants agent traffic labeled for admin controls, create a separate client with that setting enabled; it can't be changed on an existing client after November 12, 2026.
 
 <table>
-<tr><td width="33%" valign="top">
+<tr>
+<td valign="top" width="50%">
 
-**Credentials**
+**Confidential Client**
+
 ```bash
+# 1. Credentials
 export GOOGLE_OAUTH_CLIENT_ID="..."
 export GOOGLE_OAUTH_CLIENT_SECRET="..."
+
+# 2. Launch - pick a tier
+uvx workspace-mcp --tool-tier core       # essential tools
+uvx workspace-mcp --tool-tier extended   # core + management ops
+uvx workspace-mcp --tool-tier complete   # everything
+
+# Or cherry-pick services
+uvx workspace-mcp --tools gmail drive calendar
 ```
-[Full setup →](#credential-configuration)
 
-</td><td width="33%" valign="top">
+</td>
+<td valign="top" width="50%">
 
-**Launch Commands**
+**OAuth 2.1 (PKCE)**
+
 ```bash
-uvx workspace-mcp --tool-tier core
-uv run main.py --tools gmail drive
-```
-[More options →](#start-the-server)
-
-</td><td width="34%" valign="top">
-
-**Tool Tiers**
-- `core` - Essential tools
-- `extended` - Core + extras
-- `complete` - Everything
-[Details →](#tool-tiers)
-
-</td></tr>
-</table>
-
-</details>
-
-### 1. One-Click Claude Desktop Install (Recommended)
-
-1. **Download:** Grab the latest `google_workspace_mcp.dxt` from the “Releases” page
-2. **Install:** Double-click the file – Claude Desktop opens and prompts you to **Install**
-3. **Configure:** In Claude Desktop → **Settings → Extensions → Google Workspace MCP**, paste your Google OAuth credentials
-4. **Use it:** Start a new Claude chat and call any Google Workspace tool
-
->
-**Why DXT?**
-> Desktop Extensions (`.dxt`) bundle the server, dependencies, and manifest so users go from download → working MCP in **one click** – no terminal, no JSON editing, no version conflicts.
-
-#### Required Configuration
-<details>
-<summary><b>Environment Variables</b> <sub><sup>← Click to configure in Claude Desktop</sup></sub></summary>
-
-<table>
-<tr><td width="50%" valign="top">
-
-**Required**
-| Variable | Purpose |
-|----------|---------|
-| `GOOGLE_OAUTH_CLIENT_ID` | OAuth client ID from Google Cloud |
-| `GOOGLE_OAUTH_CLIENT_SECRET` | OAuth client secret |
-| `OAUTHLIB_INSECURE_TRANSPORT=1` | Development only (allows `http://` redirect) |
-
-</td><td width="50%" valign="top">
-
-**Optional**
-| Variable | Purpose |
-|----------|---------|
-| `USER_GOOGLE_EMAIL` | Default email for single-user auth |
-| `GOOGLE_PSE_API_KEY` | API key for Custom Search |
-| `GOOGLE_PSE_ENGINE_ID` | Search Engine ID for Custom Search |
-| `MCP_ENABLE_OAUTH21` | Set to `true` for OAuth 2.1 support |
-| `EXTERNAL_OAUTH21_PROVIDER` | Set to `true` for external OAuth flow with bearer tokens (requires OAuth 2.1) |
-| `WORKSPACE_MCP_STATELESS_MODE` | Set to `true` for stateless operation (requires OAuth 2.1) |
-
-</td></tr>
-</table>
-
-Claude Desktop stores these securely in the OS keychain; set them once in the extension pane.
-</details>
-
----
-
-<div align="center">
-  <video width="832" src="https://github.com/user-attachments/assets/83cca4b3-5e94-448b-acb3-6e3a27341d3a"></video>
-</div>
-
----
-
-### Prerequisites
-
-- **Python 3.10+**
-- **[uvx](https://github.com/astral-sh/uv)** (for instant installation) or [uv](https://github.com/astral-sh/uv) (for development)
-- **Google Cloud Project** with OAuth 2.0 credentials
-
-### Configuration
-
-<details open>
-<summary><b>Google Cloud Setup</b> <sub><sup>← OAuth 2.0 credentials & API enablement</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**1. Create Project**
-```text
-console.cloud.google.com
-
-→ Create new project
-→ Note project name
-```
-<sub>[Open Console →](https://console.cloud.google.com/)</sub>
-
-</td>
-<td width="33%" align="center">
-
-**2. OAuth Credentials**
-```text
-APIs & Services → Credentials
-→ Create Credentials
-→ OAuth Client ID
-→ Desktop Application
-```
-<sub>Download & save credentials</sub>
-
-</td>
-<td width="34%" align="center">
-
-**3. Enable APIs**
-```text
-APIs & Services → Library
-
-Search & enable:
-Calendar, Drive, Gmail,
-Docs, Sheets, Slides,
-Forms, Tasks, Chat, Search
-```
-<sub>See quick links below</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="3">
-
-<details>
-<summary><b>OAuth Credential Setup Guide</b> <sub><sup>← Step-by-step instructions</sup></sub></summary>
-
-**Complete Setup Process:**
-
-1. **Create OAuth 2.0 Credentials** - Visit [Google Cloud Console](https://console.cloud.google.com/)
-   - Create a new project (or use existing)
-   - Navigate to **APIs & Services → Credentials**
-   - Click **Create Credentials → OAuth Client ID**
-   - Choose **Desktop Application** as the application type (no redirect URIs needed!)
-   - Download credentials and note the Client ID and Client Secret
-
-2. **Enable Required APIs** - In **APIs & Services → Library**
-   - Search for and enable each required API
-   - Or use the quick links below for one-click enabling
-
-3. **Configure Environment** - Set your credentials:
-   ```bash
-   export GOOGLE_OAUTH_CLIENT_ID="your-client-id"
-   export GOOGLE_OAUTH_CLIENT_SECRET="your-secret"
-   ```
-
-[Full Documentation →](https://developers.google.com/workspace/guides/auth-overview)
-
-</details>
-
-</td>
-</tr>
-</table>
-
-<details>
-  <summary><b>Quick API Enable Links</b> <sub><sup>← One-click enable each Google API</sup></sub></summary>
-  You can enable each one by clicking the links below (make sure you're logged into the Google Cloud Console and have the correct project selected):
-
-* [Enable Google Calendar API](https://console.cloud.google.com/flows/enableapi?apiid=calendar-json.googleapis.com)
-* [Enable Google Drive API](https://console.cloud.google.com/flows/enableapi?apiid=drive.googleapis.com)
-* [Enable Gmail API](https://console.cloud.google.com/flows/enableapi?apiid=gmail.googleapis.com)
-* [Enable Google Docs API](https://console.cloud.google.com/flows/enableapi?apiid=docs.googleapis.com)
-* [Enable Google Sheets API](https://console.cloud.google.com/flows/enableapi?apiid=sheets.googleapis.com)
-* [Enable Google Slides API](https://console.cloud.google.com/flows/enableapi?apiid=slides.googleapis.com)
-* [Enable Google Forms API](https://console.cloud.google.com/flows/enableapi?apiid=forms.googleapis.com)
-* [Enable Google Tasks API](https://console.cloud.google.com/flows/enableapi?apiid=tasks.googleapis.com)
-* [Enable Google Chat API](https://console.cloud.google.com/flows/enableapi?apiid=chat.googleapis.com)
-* [Enable Google Custom Search API](https://console.cloud.google.com/flows/enableapi?apiid=customsearch.googleapis.com)
-
-</details>
-
-</details>
-
-1.1. **Credentials**: See [Credential Configuration](#credential-configuration) for detailed setup options
-
-2. **Environment Configuration**:
-
-<details open>
-<summary>◆ <b>Environment Variables</b> <sub><sup>← Configure your runtime environment</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**◆ Development Mode**
-```bash
-export OAUTHLIB_INSECURE_TRANSPORT=1
-```
-<sub>Allows HTTP redirect URIs</sub>
-
-</td>
-<td width="33%" align="center">
-
-**@ Default User**
-```bash
-export USER_GOOGLE_EMAIL=\
-  your.email@gmail.com
-```
-<sub>Single-user authentication</sub>
-
-</td>
-<td width="34%" align="center">
-
-**◆ Custom Search**
-```bash
-export GOOGLE_PSE_API_KEY=xxx
-export GOOGLE_PSE_ENGINE_ID=yyy
-```
-<sub>Optional: Search API setup</sub>
-
-</td>
-</tr>
-</table>
-
-</details>
-
-3. **Server Configuration**:
-
-<details open>
-<summary>◆ <b>Server Settings</b> <sub><sup>← Customize ports, URIs & proxies</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**◆ Base Configuration**
-```bash
-export WORKSPACE_MCP_BASE_URI=
-  http://localhost
+# 1. Credentials - MCP clients connect with PKCE and no
+#    secret, but Google still requires one server-side
+export MCP_ENABLE_OAUTH21=true
+export GOOGLE_OAUTH_CLIENT_ID="..."
+export GOOGLE_OAUTH_CLIENT_SECRET="..."
+#    Alternatively, point GOOGLE_CLIENT_SECRET_PATH at a client_secret.json
+#    that contains the client id and secret (env vars take precedence).
 export WORKSPACE_MCP_PORT=8000
+export GOOGLE_OAUTH_REDIRECT_URI="http://localhost:${WORKSPACE_MCP_PORT}/oauth2callback"
+export OAUTHLIB_INSECURE_TRANSPORT=1
+
+# 2. Launch - OAuth 2.1 requires HTTP transport
+uvx workspace-mcp --transport streamable-http --tool-tier core
 ```
-<sub>Server URL & port settings</sub>
-
-</td>
-<td width="33%" align="center">
-
-**↻ Proxy Support**
-```bash
-export MCP_ENABLE_OAUTH21=
-  true
-```
-<sub>Leverage multi-user OAuth2.1 clients</sub>
-
-</td>
-<td width="34%" align="center">
-
-**@ Default Email**
-```bash
-export USER_GOOGLE_EMAIL=\
-  your.email@gmail.com
-```
-<sub>Skip email in auth flows in single user mode</sub>
 
 </td>
 </tr>
 </table>
 
-<details>
-<summary>≡ <b>Configuration Details</b> <sub><sup>← Learn more about each setting</sup></sub></summary>
+**Tool tiers** keep context windows lean: `core` is the essential set, `extended` adds management operations, `complete` loads everything. Combine with `--tools <service> ...`, `--read-only`, or per-service `--permissions`, and subtract individual tools with `--disabled-tools <name> ...` - details in the [server modes docs](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=tiers-server-modes#server-modes).
 
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `WORKSPACE_MCP_BASE_URI` | Base server URI (no port) | `http://localhost` |
-| `WORKSPACE_MCP_PORT` | Server listening port | `8000` |
-| `WORKSPACE_EXTERNAL_URL` | External URL for reverse proxy setups | None |
-| `GOOGLE_OAUTH_REDIRECT_URI` | Override OAuth callback URL | Auto-constructed |
-| `USER_GOOGLE_EMAIL` | Default auth email | None |
+**Per-request toolsets** let HTTP clients sharing one server see different tools, using the same headers as the GitHub MCP server. `X-MCP-Toolsets` takes comma-separated service names (the `--tools` names, e.g. `gmail,drive`) and `X-MCP-Tools` takes comma-separated tool names (e.g. `search_gmail_messages`); when both are sent the request gets the union. Names ignore case and whitespace, unknown names match nothing, and a blank or missing header leaves the tool list unchanged. Headers only narrow what the server already loaded: a tool removed by the tier, `--tools`, `--read-only`, `--permissions` or `--disabled-tools` stays unavailable, and calls to tools outside the request's selection fail as unknown tools.
 
-</details>
+## Connect Your Client
 
-</details>
+**Claude Desktop, web & mobile** - run the server in HTTP mode and add it as a **Connector** (Settings → Connectors → Add custom connector). This is the recommended path; the [Connector guide](https://workspacemcp.com/guides/claude-connectors?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=clients-connectors) has step-by-step screenshots. Legacy stdio configuration remains available for clients without Connector support - see the [FAQ](https://workspacemcp.com/welcome/faq?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=clients-connectors-faq).
 
-### Google Custom Search Setup
-
-<details>
-<summary>◆ <b>Custom Search Configuration</b> <sub><sup>← Enable web search capabilities</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**1. Create Search Engine**
-```text
-programmablesearchengine.google.com
-/controlpanel/create
-
-→ Configure sites or entire web
-→ Note your Engine ID (cx)
-```
-<sub>[Open Control Panel →](https://programmablesearchengine.google.com/controlpanel/create)</sub>
-
-</td>
-<td width="33%" align="center">
-
-**2. Get API Key**
-```text
-developers.google.com
-/custom-search/v1/overview
-
-→ Create/select project
-→ Enable Custom Search API
-→ Create credentials (API Key)
-```
-<sub>[Get API Key →](https://developers.google.com/custom-search/v1/overview)</sub>
-
-</td>
-<td width="34%" align="center">
-
-**3. Set Variables**
-```bash
-export GOOGLE_PSE_API_KEY=\
-  "your-api-key"
-export GOOGLE_PSE_ENGINE_ID=\
-  "your-engine-id"
-```
-<sub>Configure in environment</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="3">
-
-<details>
-<summary>≡ <b>Quick Setup Guide</b> <sub><sup>← Step-by-step instructions</sup></sub></summary>
-
-**Complete Setup Process:**
-
-1. **Create Search Engine** - Visit the [Control Panel](https://programmablesearchengine.google.com/controlpanel/create)
-   - Choose "Search the entire web" or specify sites
-   - Copy the Search Engine ID (looks like: `017643444788157684527:6ivsjbpxpqw`)
-
-2. **Enable API & Get Key** - Visit [Google Developers Console](https://console.cloud.google.com/)
-   - Enable "Custom Search API" in your project
-   - Create credentials → API Key
-   - Restrict key to Custom Search API (recommended)
-
-3. **Configure Environment** - Add to your shell or `.env`:
-   ```bash
-   export GOOGLE_PSE_API_KEY="AIzaSy..."
-   export GOOGLE_PSE_ENGINE_ID="01764344478..."
-   ```
-
-≡ [Full Documentation →](https://developers.google.com/custom-search/v1/overview)
-
-</details>
-
-</td>
-</tr>
-</table>
-
-</details>
-
-### Start the Server
-
-<details open>
-<summary>▶ <b>Launch Commands</b> <sub><sup>← Choose your startup mode</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**▶ Quick Start**
-```bash
-uv run main.py
-```
-<sub>Default stdio mode</sub>
-
-</td>
-<td width="33%" align="center">
-
-**◆ HTTP Mode**
-```bash
-uv run main.py \
-  --transport streamable-http
-```
-<sub>Web interfaces & debugging</sub>
-
-</td>
-<td width="34%" align="center">
-
-**@ Single User**
-```bash
-uv run main.py \
-  --single-user
-```
-<sub>Simplified authentication</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="3">
-
-<details>
-<summary>◆ <b>Advanced Options</b> <sub><sup>← Tool selection, tiers & Docker</sup></sub></summary>
-
-**▶ Selective Tool Loading**
-```bash
-# Load specific services only
-uv run main.py --tools gmail drive calendar
-uv run main.py --tools sheets docs
-
-# Combine with other flags
-uv run main.py --single-user --tools gmail
-```
-
-**★ Tool Tiers**
-```bash
-uv run main.py --tool-tier core      # ● Essential tools only
-uv run main.py --tool-tier extended  # ◐ Core + additional
-uv run main.py --tool-tier complete  # ○ All available tools
-```
-
-**◆ Docker Deployment**
-```bash
-docker build -t workspace-mcp .
-docker run -p 8000:8000 -v $(pwd):/app \
-  workspace-mcp --transport streamable-http
-
-# With tool selection via environment variables
-docker run -e TOOL_TIER=core workspace-mcp
-docker run -e TOOLS="gmail drive calendar" workspace-mcp
-```
-
-**Available Services**: `gmail` • `drive` • `calendar` • `docs` • `sheets` • `forms` • `tasks` • `chat` • `search`
-
-</details>
-
-</td>
-</tr>
-</table>
-
-</details>
-
-### Tool Tiers
-
-The server organizes tools into **three progressive tiers** for simplified deployment. Choose a tier that matches your usage needs and API quota requirements.
-
-<table>
-<tr>
-<td width="65%" valign="top">
-
-#### <span style="color:#72898f">Available Tiers</span>
-
-**<span style="color:#2d5b69">●</span> Core** (`--tool-tier core`)
-Essential tools for everyday tasks. Perfect for light usage with minimal API quotas. Includes search, read, create, and basic modify operations across all services.
-
-**<span style="color:#72898f">●</span> Extended** (`--tool-tier extended`)
-Core functionality plus management tools. Adds labels, folders, batch operations, and advanced search. Ideal for regular usage with moderate API needs.
-
-**<span style="color:#adbcbc">●</span> Complete** (`--tool-tier complete`)
-Full API access including comments, headers/footers, publishing settings, and administrative functions. For power users needing maximum functionality.
-
-</td>
-<td width="35%" valign="top">
-
-#### <span style="color:#72898f">Important Notes</span>
-
-<span style="color:#72898f">▶</span> **Start with `core`** and upgrade as needed
-<span style="color:#72898f">▶</span> **Tiers are cumulative** – each includes all previous
-<span style="color:#72898f">▶</span> **Mix and match** with `--tools` for specific services
-<span style="color:#72898f">▶</span> **Configuration** in `core/tool_tiers.yaml`
-<span style="color:#72898f">▶</span> **Authentication** included in all tiers
-
-</td>
-</tr>
-</table>
-
-#### <span style="color:#72898f">Usage Examples</span>
+**Claude Code**
 
 ```bash
-# Basic tier selection
-uv run main.py --tool-tier core                            # Start with essential tools only
-uv run main.py --tool-tier extended                        # Expand to include management features
-uv run main.py --tool-tier complete                        # Enable all available functionality
-
-# Selective service loading with tiers
-uv run main.py --tools gmail drive --tool-tier core        # Core tools for specific services
-uv run main.py --tools gmail --tool-tier extended          # Extended Gmail functionality only
-uv run main.py --tools docs sheets --tool-tier complete    # Full access to Docs and Sheets
-```
-
-## 📋 Credential Configuration
-
-<details open>
-<summary>🔑 <b>OAuth Credentials Setup</b> <sub><sup>← Essential for all installations</sup></sub></summary>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**🚀 Environment Variables**
-```bash
-export GOOGLE_OAUTH_CLIENT_ID=\
-  "your-client-id"
-export GOOGLE_OAUTH_CLIENT_SECRET=\
-  "your-secret"
-```
-<sub>Best for production</sub>
-
-</td>
-<td width="33%" align="center">
-
-**📁 File-based**
-```bash
-# Download & place in project root
-client_secret.json
-
-# Or specify custom path
-export GOOGLE_CLIENT_SECRET_PATH=\
-  /path/to/secret.json
-```
-<sub>Traditional method</sub>
-
-</td>
-<td width="34%" align="center">
-
-**⚡ .env File**
-```bash
-cp .env.oauth21 .env
-# Edit .env with credentials
-```
-<sub>Best for development</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="3">
-
-<details>
-<summary>📖 <b>Credential Loading Details</b> <sub><sup>← Understanding priority & best practices</sup></sub></summary>
-
-**Loading Priority**
-1. Environment variables (`export VAR=value`)
-2. `.env` file in project root (warning - if you run via `uvx` rather than `uv run` from the repo directory, you are spawning a standalone process not associated with your clone of the repo and it will not find your .env file without specifying it directly)
-3. `client_secret.json` via `GOOGLE_CLIENT_SECRET_PATH`
-4. Default `client_secret.json` in project root
-
-**Why Environment Variables?**
-- ✅ **Docker/K8s ready** - Native container support
-- ✅ **Cloud platforms** - Heroku, Railway, Vercel
-- ✅ **CI/CD pipelines** - GitHub Actions, Jenkins
-- ✅ **No secrets in git** - Keep credentials secure
-- ✅ **Easy rotation** - Update without code changes
-
-</details>
-
-</td>
-</tr>
-</table>
-
-</details>
-
----
-
-## 🧰 Available Tools
-
-> **Note**: All tools support automatic authentication via `@require_google_service()` decorators with 30-minute service caching.
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 📅 **Google Calendar** <sub>[`calendar_tools.py`](gcalendar/calendar_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `list_calendars` | **Core** | List accessible calendars |
-| `get_events` | **Core** | Retrieve events with time range filtering |
-| `create_event` | **Core** | Create events with attachments & reminders |
-| `modify_event` | **Core** | Update existing events |
-| `delete_event` | Extended | Remove events |
-
-</td>
-<td width="50%" valign="top">
-
-### 📁 **Google Drive** <sub>[`drive_tools.py`](gdrive/drive_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `search_drive_files` | **Core** | Search files with query syntax |
-| `get_drive_file_content` | **Core** | Read file content (Office formats) |
-| `get_drive_file_download_url` | **Core** | Get download URL for Drive files |
-| `create_drive_file` | **Core** | Create files or fetch from URLs |
-| `share_drive_file` | **Core** | Share file with users/groups/domains/anyone |
-| `get_drive_shareable_link` | **Core** | Get shareable links for a file |
-| `list_drive_items` | Extended | List folder contents |
-| `update_drive_file` | Extended | Update file metadata, move between folders |
-| `batch_share_drive_file` | Extended | Share file with multiple recipients |
-| `update_drive_permission` | Extended | Modify permission role |
-| `remove_drive_permission` | Extended | Revoke file access |
-| `transfer_drive_ownership` | Extended | Transfer file ownership to another user |
-| `get_drive_file_permissions` | Complete | Get detailed file permissions |
-| `check_drive_file_public_access` | Complete | Check public sharing status |
-
-</td>
-</tr>
-<tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📧 **Gmail** <sub>[`gmail_tools.py`](gmail/gmail_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `search_gmail_messages` | **Core** | Search with Gmail operators |
-| `get_gmail_message_content` | **Core** | Retrieve message content |
-| `get_gmail_messages_content_batch` | **Core** | Batch retrieve message content |
-| `send_gmail_message` | **Core** | Send emails |
-| `get_gmail_thread_content` | Extended | Get full thread content |
-| `modify_gmail_message_labels` | Extended | Modify message labels |
-| `list_gmail_labels` | Extended | List available labels |
-| `manage_gmail_label` | Extended | Create/update/delete labels |
-| `draft_gmail_message` | Extended | Create drafts |
-| `get_gmail_threads_content_batch` | Complete | Batch retrieve thread content |
-| `batch_modify_gmail_message_labels` | Complete | Batch modify labels |
-| `start_google_auth` | Complete | Initialize authentication |
-
-</td>
-<td width="50%" valign="top">
-
-### 📝 **Google Docs** <sub>[`docs_tools.py`](gdocs/docs_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `get_doc_content` | **Core** | Extract document text |
-| `create_doc` | **Core** | Create new documents |
-| `modify_doc_text` | **Core** | Modify document text |
-| `search_docs` | Extended | Find documents by name |
-| `find_and_replace_doc` | Extended | Find and replace text |
-| `list_docs_in_folder` | Extended | List docs in folder |
-| `insert_doc_elements` | Extended | Add tables, lists, page breaks |
-| `insert_doc_image` | Complete | Insert images from Drive/URLs |
-| `update_doc_headers_footers` | Complete | Modify headers and footers |
-| `batch_update_doc` | Complete | Execute multiple operations |
-| `inspect_doc_structure` | Complete | Analyze document structure |
-| `export_doc_to_pdf` | Extended | Export document to PDF |
-| `create_table_with_data` | Complete | Create data tables |
-| `debug_table_structure` | Complete | Debug table issues |
-| `*_document_comments` | Complete | Read, Reply, Create, Resolve |
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📊 **Google Sheets** <sub>[`sheets_tools.py`](gsheets/sheets_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `read_sheet_values` | **Core** | Read cell ranges |
-| `modify_sheet_values` | **Core** | Write/update/clear cells |
-| `create_spreadsheet` | **Core** | Create new spreadsheets |
-| `list_spreadsheets` | Extended | List accessible spreadsheets |
-| `get_spreadsheet_info` | Extended | Get spreadsheet metadata |
-| `create_sheet` | Complete | Add sheets to existing files |
-| `*_sheet_comment` | Complete | Read/create/reply/resolve comments |
-
-</td>
-<td width="50%" valign="top">
-
-### 🖼️ **Google Slides** <sub>[`slides_tools.py`](gslides/slides_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `create_presentation` | **Core** | Create new presentations |
-| `get_presentation` | **Core** | Retrieve presentation details |
-| `batch_update_presentation` | Extended | Apply multiple updates |
-| `get_page` | Extended | Get specific slide information |
-| `get_page_thumbnail` | Extended | Generate slide thumbnails |
-| `*_presentation_comment` | Complete | Read/create/reply/resolve comments |
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📝 **Google Forms** <sub>[`forms_tools.py`](gforms/forms_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `create_form` | **Core** | Create new forms |
-| `get_form` | **Core** | Retrieve form details & URLs |
-| `set_publish_settings` | Complete | Configure form settings |
-| `get_form_response` | Complete | Get individual responses |
-| `list_form_responses` | Extended | List all responses with pagination |
-
-</td>
-<td width="50%" valign="top">
-
-### ✓ **Google Tasks** <sub>[`tasks_tools.py`](gtasks/tasks_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `list_tasks` | **Core** | List tasks with filtering |
-| `get_task` | **Core** | Retrieve task details |
-| `create_task` | **Core** | Create tasks with hierarchy |
-| `update_task` | **Core** | Modify task properties |
-| `delete_task` | Extended | Remove tasks |
-| `move_task` | Complete | Reposition tasks |
-| `clear_completed_tasks` | Complete | Hide completed tasks |
-| `*_task_list` | Complete | List/get/create/update/delete task lists |
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 **Google Chat** <sub>[`chat_tools.py`](gchat/chat_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `list_spaces` | Extended | List chat spaces/rooms |
-| `get_messages` | **Core** | Retrieve space messages |
-| `send_message` | **Core** | Send messages to spaces |
-| `search_messages` | **Core** | Search across chat history |
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 **Google Custom Search** <sub>[`search_tools.py`](gsearch/search_tools.py)</sub>
-
-| Tool | Tier | Description |
-|------|------|-------------|
-| `search_custom` | **Core** | Perform web searches |
-| `get_search_engine_info` | Complete | Retrieve search engine metadata |
-| `search_custom_siterestrict` | Extended | Search within specific domains |
-
-</td>
-</tr>
-</table>
-
-
-**Tool Tier Legend:**
-- <span style="color:#2d5b69">•</span> **Core**: Essential tools for basic functionality • Minimal API usage • Getting started
-- <span style="color:#72898f">•</span> **Extended**: Core tools + additional features • Regular usage • Expanded capabilities
-- <span style="color:#adbcbc">•</span> **Complete**: All available tools including advanced features • Power users • Full API access
-
----
-
-### Connect to Claude Desktop
-
-The server supports two transport modes:
-
-#### Stdio Mode (Default - Recommended for Claude Desktop)
-
-In general, you should use the one-click DXT installer package for Claude Desktop.
-If you are unable to for some reason, you can configure it manually via `claude_desktop_config.json`
-
-**Manual Claude Configuration (Alternative)**
-
-<details>
-<summary>📝 <b>Claude Desktop JSON Config</b> <sub><sup>← Click for manual setup instructions</sup></sub></summary>
-
-1. Open Claude Desktop Settings → Developer → Edit Config
-   - **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
-   - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
-
-2. Add the server configuration:
-```json
-{
-  "mcpServers": {
-    "google_workspace": {
-      "command": "uvx",
-      "args": ["workspace-mcp"],
-      "env": {
-        "GOOGLE_OAUTH_CLIENT_ID": "your-client-id",
-        "GOOGLE_OAUTH_CLIENT_SECRET": "your-secret",
-        "OAUTHLIB_INSECURE_TRANSPORT": "1"
-      }
-    }
-  }
-}
-```
-</details>
-
-### Connect to LM Studio
-
-Add a new MCP server in LM Studio (Settings → MCP Servers) using the same JSON format:
-
-```json
-{
-  "mcpServers": {
-    "google_workspace": {
-      "command": "uvx",
-      "args": ["workspace-mcp"],
-      "env": {
-        "GOOGLE_OAUTH_CLIENT_ID": "your-client-id",
-        "GOOGLE_OAUTH_CLIENT_SECRET": "your-secret",
-        "OAUTHLIB_INSECURE_TRANSPORT": "1",
-      }
-    }
-  }
-}
-```
-
-
-### 2. Advanced / Cross-Platform Installation
-
-If you’re developing, deploying to servers, or using another MCP-capable client, keep reading.
-
-#### Instant CLI (uvx)
-
-<details open>
-<summary>⚡ <b>Quick Start with uvx</b> <sub><sup>← No installation required!</sup></sub></summary>
-
-```bash
-# Requires Python 3.10+ and uvx
-# First, set credentials (see Credential Configuration above)
-uvx workspace-mcp --tool-tier core  # or --tools gmail drive calendar
-```
-
-> **Note**: Configure [OAuth credentials](#credential-configuration) before running. Supports environment variables, `.env` file, or `client_secret.json`.
-
-</details>
-
-### Local Development Setup
-
-<details open>
-<summary>🛠️ <b>Developer Workflow</b> <sub><sup>← Install deps, lint, and test</sup></sub></summary>
-
-```bash
-# Install everything needed for linting, tests, and release tooling
-uv sync --group dev
-
-# Run the same linter that git hooks invoke automatically
-uv run ruff check .
-
-# Execute the full test suite (async fixtures require pytest-asyncio)
-uv run pytest
-```
-
-- `uv sync --group test` installs only the testing stack if you need a slimmer environment.
-- `uv run main.py --transport streamable-http` launches the server with your checked-out code for manual verification.
-- Ruff is part of the `dev` group because pre-push hooks call `ruff check` automatically—run it locally before committing to avoid hook failures.
-
-</details>
-
-### OAuth 2.1 Support (Multi-User Bearer Token Authentication)
-
-The server includes OAuth 2.1 support for bearer token authentication, enabling multi-user session management. **OAuth 2.1 automatically reuses your existing `GOOGLE_OAUTH_CLIENT_ID` and `GOOGLE_OAUTH_CLIENT_SECRET` credentials** - no additional configuration needed!
-
-**When to use OAuth 2.1:**
-- Multiple users accessing the same MCP server instance
-- Need for bearer token authentication instead of passing user emails
-- Building web applications or APIs on top of the MCP server
-- Production environments requiring secure session management
-- Browser-based clients requiring CORS support
-
-**Enabling OAuth 2.1:**
-To enable OAuth 2.1, set the `MCP_ENABLE_OAUTH21` environment variable to `true`.
-
-```bash
-# OAuth 2.1 requires HTTP transport mode
-export MCP_ENABLE_OAUTH21=true
-uv run main.py --transport streamable-http
-```
-
-If `MCP_ENABLE_OAUTH21` is not set to `true`, the server will use legacy authentication, which is suitable for clients that do not support OAuth 2.1.
-
-<details>
-<summary>🔐 <b>How the FastMCP GoogleProvider handles OAuth</b> <sub><sup>← Advanced OAuth 2.1 details</sup></sub></summary>
-
-FastMCP ships a native `GoogleProvider` that we now rely on directly. It solves the two tricky parts of using Google OAuth with MCP clients:
-
-1.  **Dynamic Client Registration**: Google still doesn't support OAuth 2.1 DCR, but the FastMCP provider exposes the full DCR surface and forwards registrations to Google using your fixed credentials. MCP clients register as usual and the provider hands them your Google client ID/secret under the hood.
-
-2.  **CORS & Browser Compatibility**: The provider includes an OAuth proxy that serves all discovery, authorization, and token endpoints with proper CORS headers. We no longer maintain custom `/oauth2/*` routes—the provider handles the upstream exchanges securely and advertises the correct metadata to clients.
-
-The result is a leaner server that still enables any OAuth 2.1 compliant client (including browser-based ones) to authenticate through Google without bespoke code.
-
-</details>
-
-### Stateless Mode (Container-Friendly)
-
-The server supports a stateless mode designed for containerized environments where file system writes should be avoided:
-
-**Enabling Stateless Mode:**
-```bash
-# Stateless mode requires OAuth 2.1 to be enabled
-export MCP_ENABLE_OAUTH21=true
-export WORKSPACE_MCP_STATELESS_MODE=true
-uv run main.py --transport streamable-http
-```
-
-**Key Features:**
-- **No file system writes**: Credentials are never written to disk
-- **No debug logs**: File-based logging is completely disabled
-- **Memory-only sessions**: All tokens stored in memory via OAuth 2.1 session store
-- **Container-ready**: Perfect for Docker, Kubernetes, and serverless deployments
-- **Token per request**: Each request must include a valid Bearer token
-
-**Requirements:**
-- Must be used with `MCP_ENABLE_OAUTH21=true`
-- Incompatible with single-user mode
-- Clients must handle OAuth flow and send valid tokens with each request
-
-This mode is ideal for:
-- Cloud deployments where persistent storage is unavailable
-- Multi-tenant environments requiring strict isolation
-- Containerized applications with read-only filesystems
-- Serverless functions and ephemeral compute environments
-
-**MCP Inspector**: No additional configuration needed with desktop OAuth client.
-
-**Claude Code**: No additional configuration needed with desktop OAuth client.
-
-### OAuth Proxy Storage Backends
-
-The server supports pluggable storage backends for OAuth proxy state management via FastMCP 2.13.0+. Choose a backend based on your deployment needs.
-
-**Available Backends:**
-
-| Backend | Best For | Persistence | Multi-Server |
-|---------|----------|-------------|--------------|
-| Memory | Development, testing | ❌ | ❌ |
-| Disk | Single-server production | ✅ | ❌ |
-| Valkey/Redis | Distributed production | ✅ | ✅ |
-
-**Configuration:**
-
-```bash
-# Memory storage (fast, no persistence)
-export WORKSPACE_MCP_OAUTH_PROXY_STORAGE_BACKEND=memory
-
-# Disk storage (persists across restarts)
-export WORKSPACE_MCP_OAUTH_PROXY_STORAGE_BACKEND=disk
-export WORKSPACE_MCP_OAUTH_PROXY_DISK_DIRECTORY=~/.fastmcp/oauth-proxy
-
-# Valkey/Redis storage (distributed, multi-server)
-export WORKSPACE_MCP_OAUTH_PROXY_STORAGE_BACKEND=valkey
-export WORKSPACE_MCP_OAUTH_PROXY_VALKEY_HOST=redis.example.com
-export WORKSPACE_MCP_OAUTH_PROXY_VALKEY_PORT=6379
-```
-
-> Valkey support is optional. Install `workspace-mcp[valkey]` (or `py-key-value-aio[valkey]`) only if you enable the Valkey backend.
-> Windows: building `valkey-glide` from source requires MSVC C++ build tools with C11 support. If you see `aws-lc-sys` C11 errors, set `CFLAGS=/std:c11`.
-
-<details>
-<summary>🔐 <b>Valkey/Redis Configuration Options</b></summary>
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_HOST` | localhost | Valkey/Redis host |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_PORT` | 6379 | Port (6380 auto-enables TLS) |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_DB` | 0 | Database number |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_USE_TLS` | auto | Enable TLS (auto if port 6380) |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_USERNAME` | - | Authentication username |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_PASSWORD` | - | Authentication password |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_REQUEST_TIMEOUT_MS` | 5000 | Request timeout for remote hosts |
-| `WORKSPACE_MCP_OAUTH_PROXY_VALKEY_CONNECTION_TIMEOUT_MS` | 10000 | Connection timeout for remote hosts |
-
-**Encryption:** Disk and Valkey storage are encrypted with Fernet. The encryption key is derived from `FASTMCP_SERVER_AUTH_GOOGLE_JWT_SIGNING_KEY` if set, otherwise from `GOOGLE_OAUTH_CLIENT_SECRET`.
-
-</details>
-
-### External OAuth 2.1 Provider Mode
-
-The server supports an external OAuth 2.1 provider mode for scenarios where authentication is handled by an external system. In this mode, the MCP server does not manage the OAuth flow itself but expects valid bearer tokens in the Authorization header of tool calls.
-
-**Enabling External OAuth 2.1 Provider Mode:**
-```bash
-# External OAuth provider mode requires OAuth 2.1 to be enabled
-export MCP_ENABLE_OAUTH21=true
-export EXTERNAL_OAUTH21_PROVIDER=true
-uv run main.py --transport streamable-http
-```
-
-**How It Works:**
-- **Protocol-level auth disabled**: MCP handshake (`initialize`) and `tools/list` do not require authentication
-- **Tool-level auth required**: All tool calls must include `Authorization: Bearer <token>` header
-- **External OAuth flow**: Your external system handles the OAuth flow and obtains Google access tokens
-- **Token validation**: Server validates bearer tokens via Google's tokeninfo API
-- **Multi-user support**: Each request is authenticated independently based on its bearer token
-
-**Key Features:**
-- **No local OAuth flow**: Server does not provide OAuth callback endpoints or manage OAuth state
-- **Bearer token only**: All authentication via Authorization headers
-- **Stateless by design**: Works seamlessly with `WORKSPACE_MCP_STATELESS_MODE=true`
-- **External identity providers**: Integrate with your existing authentication infrastructure
-- **Tool discovery**: Clients can list available tools without authentication
-
-**Requirements:**
-- Must be used with `MCP_ENABLE_OAUTH21=true`
-- OAuth credentials still required for token validation (`GOOGLE_OAUTH_CLIENT_ID`, `GOOGLE_OAUTH_CLIENT_SECRET`)
-- External system must obtain valid Google OAuth access tokens (ya29.*)
-- Each tool call request must include valid bearer token
-
-**Use Cases:**
-- Integrating with existing authentication systems
-- Custom OAuth flows managed by your application
-- API gateways that handle authentication upstream
-- Multi-tenant SaaS applications with centralized auth
-- Mobile or web apps with their own OAuth implementation
-
-
-### VS Code MCP Client Support
-
-<details>
-<summary>🆚 <b>VS Code Configuration</b> <sub><sup>← Setup for VS Code MCP extension</sup></sub></summary>
-
-```json
-{
-    "servers": {
-        "google-workspace": {
-            "url": "http://localhost:8000/mcp/",
-            "type": "http"
-        }
-    }
-}
-```
-</details>
-
-### Claude Code MCP Client Support
-
-<details>
-<summary>🆚 <b>Claude Code Configuration</b> <sub><sup>← Setup for Claude Code MCP support</sup></sub></summary>
-
-```json
+# Start the server in HTTP mode, then:
 claude mcp add --transport http workspace-mcp http://localhost:8000/mcp
-```
-</details>
 
-#### Reverse Proxy Setup
-
-If you're running the MCP server behind a reverse proxy (nginx, Apache, Cloudflare, etc.), you have two configuration options:
-
-**Problem**: When behind a reverse proxy, the server constructs OAuth URLs using internal ports (e.g., `http://localhost:8000`) but external clients need the public URL (e.g., `https://your-domain.com`).
-
-**Solution 1**: Set `WORKSPACE_EXTERNAL_URL` for all OAuth endpoints:
-```bash
-# This configures all OAuth endpoints to use your external URL
-export WORKSPACE_EXTERNAL_URL="https://your-domain.com"
+# Optional: install the bundled skill for better Workspace tool routing
+ln -s "$(pwd)/skills/managing-google-workspace" ~/.claude/skills/managing-google-workspace
 ```
 
-**Solution 2**: Set `GOOGLE_OAUTH_REDIRECT_URI` for just the callback:
-```bash
-# This only overrides the OAuth callback URL
-export GOOGLE_OAUTH_REDIRECT_URI="https://your-domain.com/oauth2callback"
-```
+**ChatGPT** - connect via Developer Mode with the [ChatGPT guide](https://workspacemcp.com/guides/chatgpt-developer-mode?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=clients-chatgpt).
 
-You also have options for:
-| `OAUTH_CUSTOM_REDIRECT_URIS` *(optional)* | Comma-separated list of additional redirect URIs |
-| `OAUTH_ALLOWED_ORIGINS` *(optional)* | Comma-separated list of additional CORS origins |
-
-**Important**:
-- Use `WORKSPACE_EXTERNAL_URL` when all OAuth endpoints should use the external URL (recommended for reverse proxy setups)
-- Use `GOOGLE_OAUTH_REDIRECT_URI` when you only need to override the callback URL
-- The redirect URI must exactly match what's configured in your Google Cloud Console
-- Your reverse proxy must forward OAuth-related requests (`/oauth2callback`, `/oauth2/*`, `/.well-known/*`) to the MCP server
-
-<details>
-<summary>🚀 <b>Advanced uvx Commands</b> <sub><sup>← More startup options</sup></sub></summary>
+**Antigravity & Gemini CLI** - install straight from this repo. Both ask for your Google OAuth client ID and secret, then run the server over stdio with `uvx workspace-mcp`. Antigravity installs the plugin switched off: turn it on from `/plugin` or Customizations to enter the credentials.
 
 ```bash
-# Configure credentials first (see Credential Configuration section)
-
-# Start with specific tools only
-uvx workspace-mcp --tools gmail drive calendar tasks
-
-# Start with tool tiers (recommended for most users)
-uvx workspace-mcp --tool-tier core      # Essential tools
-uvx workspace-mcp --tool-tier extended  # Core + additional features
-uvx workspace-mcp --tool-tier complete  # All tools
-
-# Start in HTTP mode for debugging
-uvx workspace-mcp --transport streamable-http
+agy plugin install https://github.com/taylorwilsdon/google_workspace_mcp
+gemini extensions install https://github.com/taylorwilsdon/google_workspace_mcp
 ```
-</details>
 
-*Requires Python 3.10+ and [uvx](https://github.com/astral-sh/uv). The package is available on [PyPI](https://pypi.org/project/workspace-mcp).*
+**VS Code, LM Studio, Open WebUI, and everything else** - any MCP client works over streamable HTTP (recommended) or stdio. Client-specific walkthroughs live in the [guides](https://workspacemcp.com/guides?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=clients-guides) and [FAQ](https://workspacemcp.com/welcome/faq?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=clients-guides-faq).
 
-### Development Installation
+## CLI
 
-For development or customization:
+`workspace-cli` lists and calls tools against a running server with encrypted, disk-backed OAuth token caching - authenticate once, script forever:
 
 ```bash
-git clone https://github.com/taylorwilsdon/google_workspace_mcp.git
-cd google_workspace_mcp
-uv run main.py
+uv run workspace-cli list
+uv run workspace-cli call search_gmail_messages query="is:unread" max_results=5
 ```
 
-**Development Installation (For Contributors)**:
+Install globally with `uv tool install .` from this repo. ⚠️ Don't use `uvx workspace-cli` - an abandoned PyPI package squats that name.
 
-<details>
-<summary>🔧 <b>Developer Setup JSON</b> <sub><sup>← For contributors & customization</sup></sub></summary>
+## Deployment & Advanced Configuration
 
-```json
-{
-  "mcpServers": {
-    "google_workspace": {
-      "command": "uv",
-      "args": [
-        "run",
-        "--directory",
-        "/path/to/repo/google_workspace_mcp",
-        "main.py"
-      ],
-      "env": {
-        "GOOGLE_OAUTH_CLIENT_ID": "your-client-id",
-        "GOOGLE_OAUTH_CLIENT_SECRET": "your-secret",
-        "OAUTHLIB_INSECURE_TRANSPORT": "1"
-      }
-    }
-  }
-}
-```
-</details>
+Everything you need to run this in production lives in two places. The [documentation](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-docs) covers auth modes and server configuration:
 
-#### HTTP Mode (For debugging or web interfaces)
-If you need to use HTTP mode with Claude Desktop:
+- **[OAuth 2.1 multi-user auth](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-oauth21#authentication)** - bearer tokens, required for remote or shared HTTP endpoints
+- **[Stateless container mode](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-stateless#authentication)** - zero disk writes for locked-down deployments
+- **[OAuth proxy storage backends](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-proxy-storage#authentication)** - memory, disk, or Valkey/Redis for distributed setups
+- **[External OAuth provider mode](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-external-oauth#authentication)** - bring your own auth server, validate bearer tokens only
+- **[Service accounts with domain-wide delegation](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-service-accounts#authentication)** - per-request user impersonation with an optional domain allowlist
+- **[Trusted-gateway identity](https://workspacemcp.com/docs/deployment/gateway-identity?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-gateway-identity)** - proxy-verified per-user isolation with Pomerium, Cloudflare Access, oauth2-proxy, or any JWKS-verifiable gateway
+- **[OpenTelemetry tracing](https://workspacemcp.com/docs?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-otel#server-modes)** - optional, off unless you configure an OTLP endpoint
+- **Docker** - `docker build -t workspace-mcp . && docker run -p 8000:8000 workspace-mcp`
 
-```json
-{
-  "mcpServers": {
-    "google_workspace": {
-      "command": "npx",
-      "args": ["mcp-remote", "http://localhost:8000/mcp"]
-    }
-  }
-}
-```
+The **[Advanced Deployment guide](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-advanced)** covers self-hosting specifics: reverse proxy setup with `WORKSPACE_EXTERNAL_URL` (including the nginx `Origin: null` consent workaround, the `WORKSPACE_MCP_ALLOW_NULL_ORIGIN_CONSENT` escape hatch, and the `Referrer-Policy` pitfall), origin validation and VS Code webview allowlisting, credential store backends (local directory or GCS with CMEK enforcement), and the **[complete environment variable reference](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#environment-variables)**.
 
-*Note: Make sure to start the server with `--transport streamable-http` when using HTTP mode.*
+Production tuning is all environment variables; the names below link to their reference entries.
 
-### First-Time Authentication
+- **Google API requests:** [`WORKSPACE_MCP_GOOGLE_API_WORKERS`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_GOOGLE_API_WORKERS), [`WORKSPACE_MCP_GOOGLE_API_TIMEOUT_SECONDS`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_GOOGLE_API_TIMEOUT_SECONDS)
+- **External OAuth token validation:** [`WORKSPACE_MCP_TOKEN_VALIDATION_WORKERS`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_TOKEN_VALIDATION_WORKERS), [`WORKSPACE_MCP_TOKEN_VALIDATION_CACHE_TTL`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_TOKEN_VALIDATION_CACHE_TTL)
+- **Memory ceilings:** [`WORKSPACE_MCP_MAX_FILE_BYTES`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_MAX_FILE_BYTES), [`WORKSPACE_MCP_STATELESS_INLINE_MAX_BYTES`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_STATELESS_INLINE_MAX_BYTES), [`WORKSPACE_MCP_MAX_OFFICE_XML_BYTES`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_MAX_OFFICE_XML_BYTES)
+- **Resident memory on Linux:** the Docker image sets glibc's `MALLOC_MMAP_THRESHOLD_=131072`, so memory freed after a large response goes back to the OS and a long-running container stays near its startup size. Set the same variable when running outside the image on a glibc system; override it with `docker run -e` to choose another threshold.
+- **Text returned per call:** `get_drive_file_content` returns long content a page at a time by default, so a long file does not fill the model's context. `WORKSPACE_MCP_MAX_CONTENT_CHARS` sets the page size (default `40000`; `0` returns whole content by default). Each page ends with a note giving the `offset` to read on from. This is only the default: a client can always pass `full_content=true` to get the whole file in one call. Text being read page by page is kept in memory for ten minutes so later pages are not downloaded again, within `WORKSPACE_MCP_PAGED_CONTENT_CACHE_BYTES` per process (default `33554432`, 32 MiB; `0` keeps nothing).
+- **Gmail quoted and forwarded times:** `WORKSPACE_MCP_GMAIL_TIMEZONE`, an IANA zone such as `Europe/London`, shows the time in a reply's "On <date>, X wrote:" line and a forward's `Date:` line in that zone, as Gmail web shows the reader's own. It applies to every account on the server, and replies with attachments keep the raw `Date` header. Unset, the sender's own offset is kept; an invalid zone fails startup.
+- **Sessions and health probes:** [`WORKSPACE_MCP_SESSION_IDLE_TIMEOUT`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_SESSION_IDLE_TIMEOUT), [`WORKSPACE_MCP_READINESS_TIMEOUT_SECONDS`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_READINESS_TIMEOUT_SECONDS)
+- **Several instances behind a load balancer:** `WORKSPACE_MCP_STATELESS_HTTP=true` serves streamable HTTP without MCP sessions, so any instance can answer any request, including from clients on the older session-based protocol. Unlike `WORKSPACE_MCP_STATELESS_MODE`, it keeps the configured auth mode and persistence; state that must survive between requests (OAuth proxy storage, for example) needs a shared backend such as Valkey. `WORKSPACE_MCP_SESSION_IDLE_TIMEOUT` has no effect with it on.
+- **DNS-rebinding protection:** `WORKSPACE_MCP_ALLOWED_HOSTS`, a comma-separated list of hostnames without ports (for example `workspace-mcp,10.0.0.5`). When set, requests whose `Host` is not loopback, listed, or the host of `WORKSPACE_EXTERNAL_URL` or an allowed origin get `403`, so include every name clients and health probes use. Unset, any `Host` is accepted.
+- **Hosted servers without access to the caller's disk:** [`WORKSPACE_MCP_DISABLE_LOCAL_FILES`](https://workspacemcp.com/docs/deployment?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=deploy-env-vars#WORKSPACE_MCP_DISABLE_LOCAL_FILES)
+  With local files disabled, `create_drive_file`, `update_drive_file` and the import tools offer `return_upload_url`: the caller PUTs the bytes to the returned URL. If the file sits in a cloud-mirrored folder (Drive for desktop), copy it to a local directory first, since mirrored paths can stall mid-upload.
+- **OAuth 2.1 token refresh and lifetimes:** see [`.env.oauth21`](.env.oauth21)
+- **OAuth 2.1 consent screen:** `WORKSPACE_MCP_OAUTH_PROXY_REQUIRE_CONSENT=remember` shows the OAuth proxy's consent screen once per browser for each MCP client instead of on every authorization; cross-site navigations are still prompted. The default, `always`, prompts every time. Any other value fails startup.
+- **OAuth 2.1 Google account choice:** `WORKSPACE_MCP_OAUTH_PROXY_GOOGLE_PROMPT` sets the `prompt` the OAuth proxy sends to Google's authorization endpoint (default `consent`); external provider mode ignores it. `select_account consent` shows Google's account chooser, so a user signed in to Google with another account can pick the right one, and still returns a refresh token. The only other accepted value is `consent`; anything else fails startup.
 
-The server uses **Google Desktop OAuth** for simplified authentication:
+**Server instructions:** `WORKSPACE_MCP_SERVER_INSTRUCTIONS` sets the `instructions` text the server returns when a client connects. Clients that defer tools behind a search step, such as Claude Code with tool search, see only tool names and these instructions until they search, so say what the server covers and when to use it, for example `This server is the user's Google Workspace (Gmail, Calendar, Drive). Use these tools for any email, calendar, or file request.` Put the most important sentence first, since clients may truncate (Claude Code keeps the first 2,048 characters). In single-user mode, the `USER_GOOGLE_EMAIL` account context follows this text.
 
-- **No redirect URIs needed**: Desktop OAuth clients handle authentication without complex callback URLs
-- **Automatic flow**: The server manages the entire OAuth process transparently
-- **Transport-agnostic**: Works seamlessly in both stdio and HTTP modes
+**Upfront tools:** `WORKSPACE_MCP_ALWAYS_LOAD_TOOLS` takes comma-separated tool names (for example `search_gmail_messages,get_events`) and sets `_meta["anthropic/alwaysLoad"]: true` on them in `tools/list`, so Claude Code always loads them instead of deferring them behind tool search; other clients ignore the key. Each one costs context on every turn, so keep the list short. Unset, no tool is marked. A malformed entry fails startup; a name that matches no registered tool is logged and skipped.
 
-When calling a tool:
-1. Server returns authorization URL
-2. Open URL in browser and authorize
-3. Google provides an authorization code
-4. Paste the code when prompted (or it's handled automatically)
-5. Server completes authentication and retries your request
+For downloads, horizontally scaled or scale-to-zero HTTP deployments (Cloud Run, Kubernetes) can stage attachments in Google Cloud Storage instead of instance-local disk, whose `/attachments/{id}` URL may reach a different instance. Install the `gcs` extra and set `WORKSPACE_MCP_FILES_GCS_BUCKET` to a bucket name; objects are written under `WORKSPACE_MCP_FILES_GCS_PREFIX` (default `attachments`) and handed out as V4 signed URLs valid for one hour, which the client fetches straight from GCS. This also lets stateless mode return download URLs instead of inline files. stdio ignores the setting, since its client reads the local file path directly. The runtime service account needs object read and write access on the bucket — `roles/storage.objectUser`, or `roles/storage.objectCreator` plus `roles/storage.objectViewer` — and, without an exported private key, `roles/iam.serviceAccountTokenCreator` on itself so URLs can be signed through IAM. Read access is not optional: a signed URL carries the signer's authority, so without `storage.objects.get` the upload and the signing both succeed while the client's download fails with `403`. Objects are not deleted by the server, so add a bucket lifecycle rule that removes them after a few hours.
 
----
+## Security Best Practices
 
-## <span style="color:#adbcbc">◆ Development</span>
+By default this server sends no data anywhere except Google's APIs, using your own OAuth client credentials - no usage reporting, analytics, license server, or SaaS dependency. MIT licensed with no CLA, no dual licensing, and no copyleft in the dependency chain. The full security posture - scope minimization, sensitive-path blocking, stateless mode - is documented at [workspacemcp.com](https://workspacemcp.com/privacy?utm_source=github.com&utm_medium=referral&utm_campaign=readme&utm_content=security-privacy).
 
-### <span style="color:#72898f">Project Structure</span>
+A few things worth internalizing before you connect an LLM to your email:
 
-```
-google_workspace_mcp/
-├── auth/              # Authentication system with decorators
-├── core/              # MCP server and utilities
-├── g{service}/        # Service-specific tools
-├── main.py            # Server entry point
-├── client_secret.json # OAuth credentials (not committed)
-└── pyproject.toml     # Dependencies
-```
+- **Prompt injection is real.** Emails, docs, and events can contain hidden instructions. Only connect trusted data to an LLM, and be deliberate about which write tools you enable.
+- **Never commit** `.env`, `client_secret.json`, or `.credentials/` to source control.
+- **Local file reads are sandboxed** to the managed attachment directory. Broaden with `ALLOWED_FILE_DIRS` only if you trust the client and its data sources, and keep it as narrow as possible. `.env`, `.env.*`, `~/.ssh/`, `~/.aws/`, the server's credentials directory, and similar paths are blocked as a backstop, but no blocklist can cover every secret on every machine: configure the server for your environment, set `WORKSPACE_MCP_DISABLE_LOCAL_FILES=true` if you don't need local reads, and ideally run it in a sandbox (a container or dedicated user) with nothing sensitive on disk.
+- **Production** deployments should use HTTPS and OAuth 2.1.
 
-### Adding New Tools
+## Development
 
-```python
-from auth.service_decorator import require_google_service
-
-@require_google_service("drive", "drive_read")  # Service + scope group
-async def your_new_tool(service, param1: str, param2: int = 10):
-    """Tool description"""
-    # service is automatically injected and cached
-    result = service.files().list().execute()
-    return result  # Return native Python objects
-```
-
-### Architecture Highlights
-
-- **Service Caching**: 30-minute TTL reduces authentication overhead
-- **Scope Management**: Centralized in `SCOPE_GROUPS` for easy maintenance
-- **Error Handling**: Native exceptions instead of manual error construction
-- **Multi-Service Support**: `@require_multiple_services()` for complex tools
-
-### Credential Store System
-
-The server includes an abstract credential store API and a default backend for managing Google OAuth
-credentials with support for multiple storage backends:
-
-**Features:**
-- **Abstract Interface**: `CredentialStore` base class defines standard operations (get, store, delete, list users)
-- **Local File Storage**: `LocalDirectoryCredentialStore` implementation stores credentials as JSON files
-- **Configurable Storage**: Environment variable `GOOGLE_MCP_CREDENTIALS_DIR` sets storage location
-- **Multi-User Support**: Store and manage credentials for multiple Google accounts
-- **Automatic Directory Creation**: Storage directory is created automatically if it doesn't exist
-
-**Configuration:**
 ```bash
-# Optional: Set custom credentials directory
-export GOOGLE_MCP_CREDENTIALS_DIR="/path/to/credentials"
-
-# Default locations (if GOOGLE_MCP_CREDENTIALS_DIR not set):
-# - ~/.google_workspace_mcp/credentials (if home directory accessible)
-# - ./.credentials (fallback)
+uv sync --group dev    # install deps
+uv run ruff check .    # lint
+uv run pytest          # test
 ```
 
-**Usage Example:**
-```python
-from auth.credential_store import get_credential_store
+Single-file service modules live in `g<service>/`, tools are registered with `@server.tool` decorators, and tiers are defined in `core/tool_tiers.yaml`. PRs welcome.
 
-# Get the global credential store instance
-store = get_credential_store()
+## License
 
-# Store credentials for a user
-store.store_credential("user@example.com", credentials)
+MIT - see [`LICENSE`](LICENSE). The license is 21 lines and says what it means.
 
-# Retrieve credentials
-creds = store.get_credential("user@example.com")
-
-# List all users with stored credentials
-users = store.list_users()
-```
-
-The credential store automatically handles credential serialization, expiry parsing, and provides error handling for storage operations.
-
----
-
-## <span style="color:#adbcbc">⊠ Security</span>
-
-- **Credentials**: Never commit `.env`, `client_secret.json` or the `.credentials/` directory to source control!
-- **OAuth Callback**: Uses `http://localhost:8000/oauth2callback` for development (requires `OAUTHLIB_INSECURE_TRANSPORT=1`)
-- **Transport-Aware Callbacks**: Stdio mode starts a minimal HTTP server only for OAuth, ensuring callbacks work in all modes
-- **Production**: Use HTTPS & OAuth 2.1 and configure accordingly
-- **Scope Minimization**: Tools request only necessary permissions
-
----
-
-
----
-
-## <span style="color:#adbcbc">≡ License</span>
-
-MIT License - see `LICENSE` file for details.
+_Workspace MCP is an independent open-source project and is not affiliated with, endorsed by, or sponsored by Google LLC. Google and Google Workspace are trademarks of Google LLC._
 
 ---
 
 Validations:
 [![MCP Badge](https://lobehub.com/badge/mcp/taylorwilsdon-google_workspace_mcp)](https://lobehub.com/mcp/taylorwilsdon-google_workspace_mcp)
-
-[![Verified on MseeP](https://mseep.ai/badge.svg)](https://mseep.ai/app/eebbc4a6-0f8c-41b2-ace8-038e5516dba0)
-
-
-<div align="center">
-<img width="842" alt="Batch Emails" src="https://github.com/user-attachments/assets/0876c789-7bcc-4414-a144-6c3f0aaffc06" />
-</div>
